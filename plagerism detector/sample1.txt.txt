@@ -1,0 +1,1 @@
+Natural language processing allows computers to analyze, understand, and derive meaning from human language in a smart and useful way.

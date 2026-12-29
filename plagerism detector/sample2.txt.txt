@@ -1,0 +1,1 @@
+Natural language processing enables computers to evaluate, comprehend, and extract meaning from human speech and text efficiently.
