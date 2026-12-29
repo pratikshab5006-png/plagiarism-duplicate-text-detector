@@ -65,6 +65,13 @@ pip install -r requirements.txt
 ```bash
 streamlit run "plagerism detector/app.py"
 ```
+## Application Screenshots
+
+### Main Interface
+![Main Interface](screenshots/plagiarism-detector.png)
+
+### Similarity Detection
+![Similarity Detection](screenshots/similarity-result.png)
 
 ## Learning Outcomes
 
